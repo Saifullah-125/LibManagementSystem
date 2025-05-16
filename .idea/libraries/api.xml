@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="api">
+    <CLASSES />
+    <JAVADOC>
+      <root url="jar://$PROJECT_DIR$/../jcalendar-1.4-javadoc.jar!/doc/api" />
+    </JAVADOC>
+    <SOURCES />
+  </library>
+</component>
