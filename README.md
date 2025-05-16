@@ -1,4 +1,4 @@
-# Library-Management-System Project in OOP and MySQL
+# LibManagementSystem Project in OOP and MySQL
 Library-Management System (Project in OOP with Java and Database System MySQl
 
 # 📚 Library Management System
