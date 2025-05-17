@@ -1,0 +1,19 @@
+1. Requirements:
+a. Java (JDK):
+Download from: https://www.oracle.com/java/technologies/javase-downloads.html
+Install the latest JDK (e.g., JDK 17 or 21)
+
+b. MySQL Database
+Download from: https://dev.mysql.com/downloads/
+Install MySQL Server (remember your username and password, e.g., root/root)
+Optionally, install MySQL Workbench for an easy GUI.
+
+c. Java IDE (Optional but recommended)
+You can use any IDE like:
+1. IntelliJ IDEA
+2. Eclipse
+3. NetBeans
+Or even a text editor (like VS Code)
+
+2. Set-up The MySQL Database 
+a. Download and import libManagementSystem from 
