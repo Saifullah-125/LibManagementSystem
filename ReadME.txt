@@ -47,10 +47,36 @@ It provides a simple and user-friendly **Graphical User Interface (GUI)** built 
 
 ---
 
+
+💾 Database Structure:
+Database Name: library_management_system
+
+Tables:
+1. booksInfo
+   book_id (INT, Primary Key),
+   title (VARCHAR),
+   author (VARCHAR),
+   Availability_Status ENUM('Available', 'Issued') DEFAULT 'Available'
+
+2. studentsInfo
+   std_id (INT, Primary Key),
+   std_name (VARCHAR),
+   department (VARCHAR),
+   Semester (int),
+   year (int),
+   PhoneNo (int)
+
+3. Transaction_Info
+   std_ID (INT, foriegn Key),
+    Book_ID (INT, foriegn key),
+    Issue_Date DATE,
+    Return_Date DATE
+
 ## 🛠️ Setup Instructions
 
 1. **Clone the Repository** (if hosted on GitHub or similar):
    ```bash
    git clone https://github.com/your-repo/library-management-system.git
    cd library-management-system
+
 
