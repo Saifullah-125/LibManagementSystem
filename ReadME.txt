@@ -76,7 +76,7 @@ Tables:
 
 1. **Clone the Repository** (if hosted on GitHub or similar):
    ```bash
-   git clone https://github.com/your-repo/library-management-system.git
+   git clone https://github.com/your-repo/library-management-system
    cd library-management-system
 
 
